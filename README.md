@@ -11,7 +11,7 @@
 
 > *Data Scientist · AI/ML Developer · Systems Architect*
 >
-> I build things that work while you sleep.
+> I build things that work for you 24/7
 
 ---
 
